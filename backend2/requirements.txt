@@ -1,0 +1,9 @@
+fastapi==0.115.0
+uvicorn==0.30.0
+python-multipart==0.0.7
+sentence-transformers==3.0.1
+pandas==2.2.0
+faiss-cpu==1.8.0
+groq==0.11.0
+httpx==0.27.2          # groq 0.11.0 is incompatible with httpx >=0.28 (dropped proxies kwarg)
+python-dotenv==1.0.1

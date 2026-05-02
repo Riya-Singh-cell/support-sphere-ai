@@ -1,0 +1,52 @@
+issue,resolution,category
+Login page not loading,Clear browser cache and cookies then retry. If issue persists check your VPN or firewall settings.,Authentication
+Cannot login with correct password,Reset your password via the Forgot Password link. Ensure Caps Lock is off and there are no extra spaces.,Authentication
+Two-factor authentication code not working,Ensure your device clock is synced correctly. Try using backup codes or contact support to reset 2FA.,Authentication
+Password reset email not received,Check your spam or junk folder. Ensure the email address is registered. Wait 5 minutes and try again.,Account
+Account locked after failed attempts,Wait 30 minutes for automatic unlock or contact support to manually unlock your account.,Authentication
+Session keeps expiring,Check browser cookie settings. Disable any extensions blocking cookies. Try a private/incognito window.,Authentication
+Dashboard not loading,Hard refresh the page (Ctrl+Shift+R). Clear cache. Try a different browser or disable extensions.,Performance
+Page loading slowly,Check internet connection speed. Disable browser extensions. Try incognito mode. Contact support if persistent.,Performance
+App crashing on startup,Uninstall and reinstall the app. Ensure your OS is up to date. Clear the app cache from device settings.,Performance
+Charts and graphs not displaying,Ensure JavaScript is enabled. Disable ad blockers. Try a different browser.,Dashboard
+Reports not generating,Check if you have the required permissions. Ensure all required filters are set. Try exporting a smaller date range.,Reports
+Export to PDF not working,Try exporting to CSV first. Ensure popups are not blocked. Try on a different browser.,Reports
+CSV export missing data,Check date range filters. Ensure all columns are selected. Contact support if data is still missing.,Reports
+Cannot upload files,Check file size limit (max 10MB). Ensure file format is supported (PDF, PNG, JPG, DOCX). Check network connection.,File Upload
+File upload stuck at 0%,Refresh the page and try again. Use a wired connection. Check firewall settings blocking uploads.,File Upload
+Email notifications not received,Check spam folder. Verify notification preferences in account settings. Whitelist notifications@yourdomain.com.,Notifications
+Too many notification emails,Update notification frequency in account settings. Unsubscribe from non-essential alerts.,Notifications
+Push notifications not working,Ensure browser notifications are allowed. Re-subscribe to push notifications in account settings.,Notifications
+Cannot add team members,Ensure you have Admin role. Check if the user's email is already registered. Verify your subscription plan allows more users.,Team Management
+Team member cannot access certain features,Check the role assigned to the team member. Update permissions in Team Settings.,Team Management
+Cannot delete user account,Account deletion requires Admin access. Go to Settings > Users > select user > Delete.,Team Management
+Billing page not loading,Disable ad blockers. Clear cache. Try incognito mode. Contact billing support if issue continues.,Billing
+Payment failed,Ensure card details are correct and not expired. Check with your bank for any holds. Try a different card.,Billing
+Invoice not received,Check spam folder. Verify billing email in account settings. Download invoice manually from Billing > History.,Billing
+Subscription not updated after payment,Wait 5-10 minutes for processing. Hard refresh the page. Contact billing support if subscription is still not updated.,Billing
+Cannot cancel subscription,Go to Settings > Billing > Cancel Subscription. If button is missing you may need to contact support.,Billing
+API key not working,Regenerate the API key in Developer Settings. Ensure the key has the required permissions. Check for extra whitespace.,API
+API rate limit exceeded,Implement exponential backoff in requests. Check your plan limits. Consider upgrading for higher limits.,API
+Webhook not triggering,Verify the webhook URL is correct and accessible. Check the events subscribed. Review logs in Developer > Webhooks.,API
+Data not syncing,Trigger a manual sync from Settings > Integrations. Check integration credentials. Ensure third-party service is accessible.,Integration
+Integration with Slack not working,Reconnect the Slack integration. Ensure the Slack app has correct channel permissions.,Integration
+Google Calendar sync broken,Revoke and re-authorize Google Calendar in integrations. Ensure correct Google account is selected.,Integration
+Cannot connect CRM integration,Check API credentials in integration settings. Ensure the CRM is accessible and not blocking connections.,Integration
+Mobile app not loading on iOS,Update the app to the latest version. Restart your iPhone. Check internet connection.,Mobile
+Mobile app not loading on Android,Clear app cache from Android Settings > Apps. Reinstall if issue persists.,Mobile
+Cannot log in on mobile,Ensure you are using the latest app version. Check if biometric login is enabled and working.,Mobile
+Search not returning results,Clear search filters and try again. Check spelling. Use partial keywords instead of full phrases.,Search
+Filter not working correctly,Reset all filters and reapply one at a time to identify the conflicting filter.,Search
+Data not found after migration,Contact support with your account ID. Data migrations can take up to 24 hours to fully reflect.,Data
+Accidentally deleted data,Contact support immediately. Deleted data may be recoverable within 30 days from backups.,Data
+Cannot restore backup,Ensure the backup file is not corrupted. Contact support for assistance with manual restoration.,Data
+Account not verified after signup,Check spam folder for the verification email. Click Resend Verification in your profile settings.,Onboarding
+Onboarding wizard not completing,Try clearing cache and completing each step again. Ensure all required fields are filled.,Onboarding
+Cannot change profile picture,Ensure image is less than 2MB and in JPG or PNG format. Try uploading from a desktop browser.,Profile
+Username already taken,Choose a different username. Usernames must be unique across the platform.,Profile
+Cannot update email address,Verify current email first before changing. A verification link will be sent to the new email.,Profile
+App not compatible with browser,Use the latest version of Chrome Firefox or Edge. Internet Explorer is not supported.,Browser Compatibility
+Dark mode not saving,Clear cookies and re-enable dark mode. Ensure browser is not overriding theme settings.,Settings
+Language settings not applying,Log out and log back in after changing language settings.,Settings
+Keyboard shortcuts not working,Reset keyboard shortcuts in Settings > Accessibility. Ensure no browser extensions are intercepting.,Accessibility
+Screen reader not compatible,Use Chrome with NVDA or JAWS. Contact support if specific elements are not accessible.,Accessibility
